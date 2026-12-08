@@ -84,6 +84,7 @@ For the most accurate and complete list, check `data/links.index` in the reposit
 - ITV X  
 - Kanopy  
 - Microsoft Movies and TV  
+- Ministry of Gaming
 - My5  
 - Nebula  
 - Netflix  
